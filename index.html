@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alorixe Studio</title>
+<meta name="description" content="Alorixe Studio, un studio vidéo privé qui accompagne une vidéo YouTube de l’idée à la mise en ligne.">
+<meta property="og:title" content="Alorixe Studio">
+<meta property="og:description" content="D’une idée à un film prêt à publier.">
+<meta property="og:url" content="https://alorixe.com/">
+<link rel="canonical" href="https://alorixe.com/">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="police.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scene">
+<header class="cadre haut">
+<a class="marque" href="/"><img src="logo.svg" alt="" width="34" height="34">Alorixe Studio</a>
+<nav aria-label="Liens"><a href="#etapes">Les étapes</a><a href="#acces">Accès</a></nav>
+</header>
+<section class="cadre hero" aria-labelledby="titre">
+<div class="dire">
+<h1 id="titre">D’une idée à un film prêt à publier</h1>
+<p>Alorixe Studio réunit l’écriture, la voix, le montage et la mise en ligne de vidéos YouTube dans une seule application Windows.</p>
+</div>
+<svg class="film" id="film" viewBox="0 0 1600 900" role="img" aria-label="Séquence animée : un navire quitte Newark en 1956 avec 58 conteneurs, et le coût de chargement d’une tonne passe de 5,83 dollars à 16 cents.">
+<g id="p0"><rect width="1600" height="900" fill="#ffc64d"/>
+<text x="90" y="330" class="t xl" fill="#17124a">26 avril</text><text x="90" y="570" class="t xl" fill="#17124a">1956</text>
+<g id="navire"><g id="pont"></g><path d="M0 640H2500V900H170Z" fill="#17124a"/></g>
+<rect y="838" width="1600" height="62" fill="#6e44ff"/></g>
+<g id="p1" visibility="hidden"><rect width="1600" height="900" fill="#17124a"/>
+<text id="compte" x="147" y="230" class="t l" fill="#fff">58</text><text id="mot" x="425" y="230" class="t m" fill="#fff">conteneurs</text><g id="caisses"></g></g>
+<g id="p2" visibility="hidden"><rect width="1600" height="900" fill="#ff7a59"/>
+<text x="102" y="350" class="t xl" fill="#17124a">5,83 $</text><text x="110" y="492" class="t s" fill="#17124a">une tonne chargée à la main</text>
+<rect id="barre" x="110" y="625" width="1380" height="170" fill="#17124a"/></g>
+<g id="p3" visibility="hidden"><rect width="1600" height="900" fill="#f1eeff"/>
+<text x="102" y="350" class="t xl" fill="#17124a">0,16 $</text><text x="110" y="492" class="t s" fill="#17124a">la même tonne en conteneur</text>
+<rect id="reste" x="110" y="625" width="37" height="170" fill="#17124a"/></g>
+</svg>
+<div class="lecture">
+<button type="button" id="jouer"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path id="icone" fill="currentColor" d="M7 4l13 8-13 8z"/></svg><span id="libelle">Lire</span></button>
+<p id="phrase"></p>
+</div>
+<div class="banc">
+<div class="noms" aria-hidden="true"><span>Voix</span><span>Image</span><span>Musique</span></div>
+<div class="pistes">
+<svg id="onde" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true"></svg>
+<div class="plans" aria-hidden="true"><i style="flex:40;background:#ffc64d">Départ</i><i style="flex:36;background:#17124a;color:#fff">Pont</i><i style="flex:34;background:#ff7a59">Avant</i><i style="flex:34;background:#f1eeff">Après</i></div>
+<svg id="musique" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true"><path fill="#b9a6ff"/></svg>
+<div id="tete" aria-hidden="true"></div>
+<input id="temps" type="range" min="0" max="14.4" step="0.05" value="0" aria-label="Position dans la séquence">
+</div>
+</div>
+<p class="note">Déplacez le curseur : l’image suit la phrase, et la musique se tait pour le dernier chiffre. Séquence dessinée pour cette page, chiffres de Marc Levinson, <cite>The Box</cite>.</p>
+</section>
+</div>
+<main>
+<section class="cadre" id="etapes">
+<h2>Le parcours d’une vidéo</h2>
+<ol>
+<li><h3>Choisir le sujet</h3><p>Le studio suit l’actualité, les questions des spectateurs et les vidéos qui marchent dans le domaine. Il en tire des idées, classées selon la chaîne.</p></li>
+<li><h3>Écrire</h3><p>Il cherche des sources, rédige le script et contrôle les faits. Le texte peut aussi venir entièrement de l’auteur.</p></li>
+<li><h3>Donner la voix</h3><p>L’auteur dépose son enregistrement ou utilise une voix de synthèse. La durée de chaque phrase règle ensuite le montage.</p></li>
+<li><h3>Monter</h3><p>Archives, images libres, extraits et animations sont placés sur les mots qu’ils illustrent. La musique et les bruitages suivent le récit.</p></li>
+<li><h3>Relire</h3><p>Une remarque se pose à la seconde voulue. Seul le passage concerné est refait.</p></li>
+<li><h3>Publier et apprendre</h3><p>Titre, miniature et date de sortie se préparent au même endroit. Les résultats de la vidéo servent à choisir les suivantes.</p></li>
+</ol>
+</section>
+<section class="cadre duo">
+<h2>Une personne garde la main</h2>
+<div><p>Le studio s’appuie sur des modèles d’intelligence artificielle pour chercher, écrire et monter. Il peut enchaîner plusieurs étapes seul, mais aucune vidéo, modification ou réponse ne part sur YouTube sans confirmation.</p>
+<p>Chaque film est livré avec la liste de ses sources et les crédits de ses images.</p></div>
+</section>
+<section class="cadre duo" id="acces">
+<h2>Un outil privé</h2>
+<div><p>Alorixe Studio n’est pas en vente et n’ouvre pas d’inscriptions. Il sert à son éditeur et aux personnes qu’il autorise.</p>
+<p>Pour une question ou une collaboration, écrivez à <a href="mailto:alorixe%2Bcontact@gmail.com">alorixe+contact@gmail.com</a>.</p></div>
+</section>
+</main>
+<footer class="cadre"><p>Alorixe Studio est une application indépendante, ni éditée ni approuvée par YouTube ou Google.</p>
+<nav aria-label="Informations légales"><a href="https://studio.alorixe.com/">Connexion à YouTube</a><a href="https://studio.alorixe.com/confidentialite.html">Confidentialité</a><a href="https://studio.alorixe.com/conditions.html">Conditions</a></nav></footer>
+<script src="sequence.js"></script>
+</body>
+</html>
